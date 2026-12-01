@@ -13,7 +13,7 @@
   "reports_sent": {
     "us_close": "us_close:2026-12-01",
     "europe_close": "europe_close:2026-11-27",
-    "morning": "morning:2026-11-20"
+    "morning": "morning:2026-12-01"
   },
   "alerts_sent": {
     "BTC-EUR:2026-10-08": true,
