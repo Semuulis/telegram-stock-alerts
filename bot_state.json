@@ -11,7 +11,7 @@
   "disabled": [],
   "offset": 485209741,
   "reports_sent": {
-    "us_close": "us_close:2026-12-01",
+    "us_close": "us_close:2026-12-05",
     "europe_close": "europe_close:2026-12-02",
     "morning": "morning:2026-12-04"
   },
@@ -47,7 +47,8 @@
     "ASPI:2026-11-20": true,
     "BTC-EUR:2026-11-20": true,
     "ETH-EUR:2026-11-20": true,
-    "ETH-EUR:2026-11-28": true
+    "ETH-EUR:2026-11-28": true,
+    "MSTR:2026-12-04": true
   },
   "commands_registered": true
 }
