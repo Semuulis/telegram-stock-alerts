@@ -12,7 +12,7 @@
   "offset": 485209741,
   "reports_sent": {
     "us_close": "us_close:2026-12-16",
-    "europe_close": "europe_close:2026-12-02",
+    "europe_close": "europe_close:2026-12-16",
     "morning": "morning:2026-12-16"
   },
   "alerts_sent": {
@@ -59,7 +59,8 @@
     "IWDA.AS:2026-12-14": true,
     "MSTR:2026-12-14": true,
     "ASPI:2026-12-14": true,
-    "BTC-EUR:2026-12-15": true
+    "BTC-EUR:2026-12-15": true,
+    "IWDA.AS:2026-12-16": true
   },
   "commands_registered": true
 }
