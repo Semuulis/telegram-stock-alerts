@@ -13,7 +13,7 @@
   "reports_sent": {
     "us_close": "us_close:2026-12-16",
     "europe_close": "europe_close:2026-12-02",
-    "morning": "morning:2026-12-14"
+    "morning": "morning:2026-12-16"
   },
   "alerts_sent": {
     "BTC-EUR:2026-10-08": true,
@@ -55,7 +55,11 @@
     "ETH-EUR:2026-12-05": true,
     "ASPI:2026-12-11": true,
     "IWDA.AS:2026-12-15": true,
-    "MSTR:2026-12-15": true
+    "MSTR:2026-12-15": true,
+    "IWDA.AS:2026-12-14": true,
+    "MSTR:2026-12-14": true,
+    "ASPI:2026-12-14": true,
+    "BTC-EUR:2026-12-15": true
   },
   "commands_registered": true
 }
